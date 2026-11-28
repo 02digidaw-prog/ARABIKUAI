@@ -1,0 +1,2 @@
+ALTER TABLE public.levels
+  ADD COLUMN characters jsonb NOT NULL DEFAULT '{"A":{"name":"Ahmad","avatar":"preset:ahmad","voice":"pria-muda-ceria"},"B":{"name":"Fatimah","avatar":"preset:fatimah","voice":"wanita-muda-tenang"}}'::jsonb;
